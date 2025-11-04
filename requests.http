@@ -1,0 +1,12 @@
+### 1) Login
+POST http://localhost:8081/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "admin123"
+}
+
+### 2) Call secured endpoint
+GET http://localhost:8081/api/candidates
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc2MjI1NjUwNywiZXhwIjoxNzYyMjYwMTA3fQ.uSNiLJh3twZT79EhzmiW8QVxI5H9WUNJkp5T_nVspmQ
